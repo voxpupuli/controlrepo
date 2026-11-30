@@ -14,6 +14,7 @@ class profiles::choria (
     manage_package_repo => true,
     log_level           => 'info',
     logfile             => 'stdout',
+    version             => 'installed',
   }
 
   class { 'nftables::rules::out::choria':
