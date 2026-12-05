@@ -120,7 +120,7 @@
     },
     {
       "name": "cirrax/libvirt",
-      "version_requirement": ">= 5.0.4 < 6.0.0"
+      "version_requirement": ">= 5.0.4 < 7.0.0"
     },
     {
       "name": "puppet/redis",
