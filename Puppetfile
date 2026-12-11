@@ -21,7 +21,7 @@ mod 'puppetlabs-docker', '10.6.0'
 mod 'puppetlabs-inifile', '6.6.1'
 mod 'puppetlabs-mount_core', '2.1.0'
 mod 'puppetlabs-postgresql', '10.9.0'
-mod 'puppet-openvoxdb', '9.3.0'
+mod 'puppet-openvoxdb', '9.4.0'
 # metadata bumps are unreleased :sadface:
 mod 'puppetlabs-rsync',
   git: 'https://github.com/puppetlabs/puppetlabs-rsync',
