@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# This file is managed by puppet
+# This file is managed by puppet and executed by the puppet user
 
 set -e
 if [[ -z "$1" ]]; then
@@ -9,7 +9,7 @@ if [[ -z "$1" ]]; then
 fi
 
 # workaround for newer git
-if ! grep -q "/etc/puppetlabs/code/environments/${1}" .gitconfig; then
+if ! grep -q "/etc/puppetlabs/code/environments/${1}" /opt/puppetlabs/server/data/puppetserver/.gitconfig; then
   git config --global --add safe.directory "/etc/puppetlabs/code/environments/${1}"
 fi
 cd /etc/puppetlabs/code/environments/"$1" && git rev-parse HEAD
