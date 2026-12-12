@@ -44,7 +44,7 @@
     },
     {
       "name": "saz/ssh",
-      "version_requirement": ">= 10.0.0 < 12.0.0"
+      "version_requirement": ">= 10.0.0 < 16.0.0"
     },
     {
       "name": "puppet/ssh_keygen",
