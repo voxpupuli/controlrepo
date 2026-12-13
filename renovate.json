@@ -3,7 +3,9 @@
   "enabledManagers": ["puppet"],
   "addLabels": ["renovate", "puppet", "dependencies"],
   "assigneesFromCodeOwners": true,
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "automerge": true,
   "automergeType": "pr"
 }
